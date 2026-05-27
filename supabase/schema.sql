@@ -126,6 +126,10 @@ $$;
 
 grant execute on function public.na_track(text, text, jsonb) to anon, authenticated;
 
+-- Browser tracking: hosted Supabase PostgREST allows CORS from any origin for RPC.
+-- Tracker sends apikey, Authorization, Content-Type, and x-client-info (see public/na.js).
+-- Smoke test: npm run verify:track (with VITE_* env set)
+
 -- ── Dashboard RPC (report_secret reads aggregates) ──
 
 create or replace function public.na_dashboard_report(

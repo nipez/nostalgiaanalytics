@@ -29,12 +29,20 @@ AGENTS.md             # Cursor cloud agent instructions
 
 ## Deploy
 
-Build static app (`npm run build`), host on GitHub Pages / Vercel / Cloudflare. Serve `na.js` from same origin or CDN.
+**GitHub Pages (recommended):** see [docs/DEPLOY.md](docs/DEPLOY.md) for Supabase setup, repository secrets, and enabling Pages.
 
-Set env:
-- `VITE_SUPABASE_URL`
-- `VITE_SUPABASE_ANON_KEY`
-- `VITE_DEMO_SITE_KEY` / `VITE_DEMO_REPORT_SECRET` (optional defaults)
+Quick checklist:
+
+1. Run `supabase/schema.sql` in your Supabase SQL Editor
+2. Add Actions secrets: `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`, `VITE_DEMO_SITE_KEY`, `VITE_DEMO_REPORT_SECRET`
+3. Enable **Pages → GitHub Actions**; push to `main`
+4. Visit the site — the landing page self-tracks via `na.js` when env is set at build time
+
+Verify RPC: `npm run verify:track` (with the same `VITE_*` env vars).
+
+**SPA:** [docs/SPA.md](docs/SPA.md) · hook: `src/hooks/useNostalgiaAnalytics.ts`
+
+Other hosts: build with `npm run build`, set `VITE_BASE_PATH` if not served from domain root. Serve `na.js` from the same origin or CDN.
 
 ## Philosophy
 

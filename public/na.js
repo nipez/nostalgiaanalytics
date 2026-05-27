@@ -102,12 +102,17 @@
       p_payload: payload,
     }
 
-    fetch(SUPABASE_URL + '/rest/v1/rpc/na_track', {
+    var rpcUrl = SUPABASE_URL.replace(/\/$/, '') + '/rest/v1/rpc/na_track'
+
+    fetch(rpcUrl, {
       method: 'POST',
+      mode: 'cors',
+      credentials: 'omit',
       headers: {
         'Content-Type': 'application/json',
         apikey: SUPABASE_ANON,
         Authorization: 'Bearer ' + SUPABASE_ANON,
+        'x-client-info': 'nostalgia-analytics/1.0',
       },
       body: JSON.stringify(body),
       keepalive: true,
