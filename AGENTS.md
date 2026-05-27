@@ -22,10 +22,10 @@ Use prefix `cursor/` and suffix `-2af1` for cloud agent branches, e.g. `cursor/m
 ## Priority roadmap (pick up in order)
 
 ### P0 — Make it usable end-to-end
-- [ ] GitHub Pages deploy workflow + env secrets
-- [ ] Hosted demo with live tracker on landing page (track ourselves)
-- [ ] Fix tracker: verify `na_track` RPC from browser CORS
-- [ ] SPA integration doc + optional React hook `useNostalgiaAnalytics`
+- [x] GitHub Pages deploy workflow + env secrets (see docs/DEPLOY.md)
+- [x] Hosted demo with live tracker on landing page (track ourselves)
+- [x] Fix tracker: verify `na_track` RPC from browser CORS
+- [x] SPA integration doc + optional React hook `useNostalgiaAnalytics`
 
 ### P1 — Product polish
 - [ ] Site signup flow (create `na_sites` row via authenticated admin — not manual SQL)

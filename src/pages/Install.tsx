@@ -51,6 +51,10 @@ values (
         <pre className="na-code">{EVENT_SNIPPET}</pre>
 
         <h2 style={{ fontSize: '1.1rem', marginTop: 24 }}>SPA (React, etc.)</h2>
+        <p style={{ color: '#5f6368' }}>
+          See <a href="https://github.com/nipez/nostalgiaanalytics/blob/main/docs/SPA.md">docs/SPA.md</a>{' '}
+          for React Router hook <code>useNostalgiaAnalytics</code> and other frameworks.
+        </p>
         <pre className="na-code">{`// After client-side route change:
 na('spa', window.location.pathname + window.location.search);`}</pre>
 
