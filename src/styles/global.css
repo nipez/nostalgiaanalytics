@@ -1,0 +1,390 @@
+.na-app {
+  min-height: 100dvh;
+  font-family: 'IBM Plex Sans', system-ui, sans-serif;
+  color: #202124;
+  background: #f8f9fa;
+}
+
+.na-container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.na-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 0;
+  border-bottom: 1px solid #dadce0;
+  background: #fff;
+}
+
+.na-logo {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #1a73e8;
+  text-decoration: none;
+  letter-spacing: -0.02em;
+}
+
+.na-logo span {
+  color: #5f6368;
+  font-weight: 500;
+}
+
+.na-nav-links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.na-nav-links a {
+  color: #5f6368;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.92rem;
+}
+
+.na-nav-links a:hover {
+  color: #1a73e8;
+}
+
+.na-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 18px;
+  border-radius: 4px;
+  border: none;
+  background: #1a73e8;
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.na-btn:hover {
+  background: #1765cc;
+}
+
+.na-btn--ghost {
+  background: #fff;
+  color: #1a73e8;
+  border: 1px solid #dadce0;
+}
+
+.na-btn--ghost:hover {
+  background: #f1f3f4;
+}
+
+.na-hero {
+  padding: 64px 0 48px;
+  text-align: center;
+  background: linear-gradient(180deg, #fff 0%, #f8f9fa 100%);
+}
+
+.na-hero h1 {
+  margin: 0 0 16px;
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+
+.na-hero p {
+  margin: 0 auto 28px;
+  max-width: 560px;
+  color: #5f6368;
+  font-size: 1.08rem;
+  line-height: 1.55;
+}
+
+.na-hero-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.na-features {
+  padding: 48px 0 64px;
+}
+
+.na-features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.na-feature {
+  background: #fff;
+  border: 1px solid #dadce0;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.na-feature h3 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+  color: #1a73e8;
+}
+
+.na-feature p {
+  margin: 0;
+  color: #5f6368;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.na-compare {
+  background: #fff;
+  border-top: 1px solid #dadce0;
+  padding: 48px 0;
+}
+
+.na-compare h2 {
+  text-align: center;
+  margin: 0 0 24px;
+}
+
+.na-compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.na-compare-table th,
+.na-compare-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #e8eaed;
+  text-align: left;
+}
+
+.na-compare-table th {
+  background: #f1f3f4;
+  font-weight: 600;
+}
+
+.na-foot {
+  padding: 32px 0;
+  text-align: center;
+  color: #80868b;
+  font-size: 0.85rem;
+}
+
+/* Dashboard */
+.na-dash {
+  min-height: 100dvh;
+  background: #f8f9fa;
+}
+
+.na-dash-header {
+  background: #fff;
+  border-bottom: 1px solid #dadce0;
+  padding: 16px 20px;
+}
+
+.na-dash-header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.na-dash-title {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.na-dash-sub {
+  margin: 4px 0 0;
+  font-size: 0.85rem;
+  color: #5f6368;
+}
+
+.na-dash-controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.na-dash-controls select,
+.na-dash-controls input {
+  padding: 8px 12px;
+  border: 1px solid #dadce0;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 0.88rem;
+}
+
+.na-dash-body {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.na-kpi-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.na-kpi {
+  background: #fff;
+  border: 1px solid #dadce0;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.na-kpi-label {
+  margin: 0 0 4px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #80868b;
+}
+
+.na-kpi-value {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #202124;
+}
+
+.na-panel-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 800px) {
+  .na-panel-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .na-panel--wide {
+    grid-column: 1 / -1;
+  }
+}
+
+.na-panel {
+  background: #fff;
+  border: 1px solid #dadce0;
+  border-radius: 8px;
+  padding: 16px 18px 20px;
+}
+
+.na-panel h2 {
+  margin: 0 0 14px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #202124;
+}
+
+.na-bar-row {
+  display: grid;
+  grid-template-columns: minmax(80px, 1.2fr) 1fr 48px;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 0.82rem;
+}
+
+.na-bar-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #3c4043;
+}
+
+.na-bar-track {
+  height: 10px;
+  background: #e8eaed;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.na-bar-fill {
+  height: 100%;
+  background: #1a73e8;
+  border-radius: 2px;
+  min-width: 2px;
+}
+
+.na-bar-fill--green {
+  background: #34a853;
+}
+
+.na-bar-fill--orange {
+  background: #fbbc04;
+}
+
+.na-spark {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  height: 100px;
+}
+
+.na-spark-bar {
+  flex: 1;
+  min-width: 6px;
+  background: #1a73e8;
+  border-radius: 2px 2px 0 0;
+}
+
+.na-error {
+  margin: 16px 0;
+  padding: 12px 16px;
+  background: #fce8e6;
+  border: 1px solid #f28b82;
+  border-radius: 4px;
+  color: #c5221f;
+  font-size: 0.9rem;
+}
+
+.na-unlock {
+  max-width: 400px;
+  margin: 48px auto;
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #dadce0;
+  border-radius: 8px;
+}
+
+.na-unlock label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.na-unlock input {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  border: 1px solid #dadce0;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.na-code {
+  background: #f1f3f4;
+  border: 1px solid #dadce0;
+  border-radius: 4px;
+  padding: 14px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.78rem;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
